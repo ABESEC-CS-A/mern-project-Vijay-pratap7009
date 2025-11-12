@@ -3,7 +3,7 @@ import React from 'react'
 const App = () => {
   return (
     <div>
-      My Hackathon Tracker App
+     <h1>My Hackathon Tracker App</h1> 
     </div>
   )
 }
